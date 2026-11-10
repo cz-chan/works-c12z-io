@@ -198,6 +198,14 @@ _January 2024 - currently_
 
 Here I learn technical programming skills from JavaScript, frameworks frontend like Astro, React and Next to Python for Data Science and AI to data bases and backend like SQL, Node and Docker.
 
+### University of Alicante
+
+Chemical Engineering\
+**Alicante · Spain**\
+_January 2014 - 2017_
+
+Here I learned the scientific and technical foundations that guide me today. I learned to think analytically and systematically. I also learned to develop a mental framework for breaking problems down into their basic components in order to find optimal solutions.
+
 ## ADDITIONAL SKILLS & TOOLS
 
 - Tools & Technologies

@@ -49,21 +49,22 @@ PropTech for student housing in Alicante and Murcia: built and ran the business 
 
 ## Own Projects
 
+**[skills.c12z.io](https://skills.c12z.io)** — An open source collection of the agent skills I create and use in my day-to-day work and anyone can install and use them too. All skills are tested by agents or by me as part of dogfooding.
+
 **[qiip.me](https://qiip.me)** — link routing tool: reading-time and metadata validation, UTM builder and branded QR generator; currently adding dynamic QRs, HTML-to-Markdown for LLMs and a branded URL shortener.
 
 **[lavidamodernaes.com](https://lavidamodernaes.com)** — searchable archive of hundreds of phrases from the show, structured by season, author and episode.
-
-**[skills.c12z.io](https://skills.c12z.io)** - A page where I upload the skills I've been creating and using, and which I share so that everyone else can use them too.
 
 In private beta: **squint.me**: real-time metadata, schema and LLM-readiness checks, **aromathic.com**: speech-to-text recipe network for family at this moment, and **cliima.com**: climate data for agricultural decisions.
 
 ## Education & Knowledge
 
-- **DAW** — Associate Degree in Web Development: frontend, backend, databases, APIs and web architecture, plus self-paced study of TypeScript, React, Docker, Kubernetes, PostgreSQL, and SDD with AI infrastructure
+- **DAW** — Associate Degree in Web Development.
 - **Behavioral Science**
 - **[CXL](https://cxl.com/institute/credential/9092826/)** — Growth, Marketing, Behavioral & CRO
 - **[Growth Rockstar](https://www.growthrockstar.com/alumni/chema-ferrndez)**
 - **[Product Hackers](https://www.linkedin.com/in/chemaferrandez/details/certifications/)** — Growth, CRO & Experimentation
 - **DevTalles** — Developer Skills
+- **Chemical Engineering** - University of Alicante
 
 [passage omitted]
