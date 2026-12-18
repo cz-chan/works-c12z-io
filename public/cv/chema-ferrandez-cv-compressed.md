@@ -55,7 +55,7 @@ PropTech for student housing in Alicante and Murcia: built and ran the business 
 
 **[lavidamodernaes.com](https://lavidamodernaes.com)** — searchable archive of hundreds of phrases from the show, structured by season, author and episode.
 
-In private beta: **squint.me**: real-time metadata, schema and LLM-readiness checks, **aromathic.com**: speech-to-text recipe network for family at this moment, and **cliima.com**: climate data for agricultural decisions.
+In progress: **squint.me**: real-time metadata, schema and LLM-readiness checks, **aromathic.com**: speech-to-text recipe network for family at this moment, and **cliima.com**: climate data for agricultural decisions.
 
 ## Education & Knowledge
 
