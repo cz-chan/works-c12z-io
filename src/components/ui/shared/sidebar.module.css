@@ -1,5 +1,5 @@
 .sidebar {
-	padding: var(--w-space-6) var(--w-space-5);
+	padding: var(--w-space-5);
 
 	display: grid;
 	/* mobile: last row holds "go to blog" (left) and the status (right) */
@@ -111,6 +111,12 @@
 	& .navItemFull {
 		grid-column: 1 / -1;
 	}
+
+	/* mobile: cell set per link in home-links.ts; the rest flow around it */
+	& .navItemPlaced {
+		grid-row: var(--mobile-row);
+		grid-column: var(--mobile-column);
+	}
 }
 
 .navLink {
@@ -202,6 +208,12 @@
 	.navList {
 		grid-template-columns: 1fr;
 		gap: var(--w-space-5);
+
+		/* desktop: back to source order, right after "past works" */
+		& .navItemPlaced {
+			grid-column: auto;
+			grid-row: auto;
+		}
 	}
 }
 

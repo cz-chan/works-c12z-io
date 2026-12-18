@@ -35,14 +35,25 @@ import CopyMarkdownCV from "./copy-as-md/CopyMarkdownCV.astro";
 			role="list"
 		>
 			{homeLinks.map((link) => {
-				const { href, label, note, download } = link;
+				const { href, label, note, download, mobileCell } = link;
 				const isExternal = href.startsWith("https");
 				const hasAttributes = isExternal
 					? { target: "_blank", rel: "noopener noreferrer" }
 					: {};
 
 				return (
-					<li class={styles.navItem}>
+					<li
+						class:list={[
+							styles.navItem,
+							mobileCell && styles.navItemPlaced,
+						]}
+						style={
+							mobileCell && {
+								"--mobile-row": mobileCell.row,
+								"--mobile-column": mobileCell.column,
+							}
+						}
+					>
 						<a
 							{...hasAttributes}
 							download={download}
