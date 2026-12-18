@@ -7,17 +7,18 @@ import CopyMarkdownCV from "./copy-as-md/CopyMarkdownCV.astro";
 ---
 
 <header class={`${styles.sidebar} w-invert`}>
+	<a
+		class={styles.status}
+		href="/contact"
+	>
+		<span
+			class={styles.statusDot}
+			aria-hidden="true"
+		></span>
+		open to work
+	</a>
+
 	<section class={styles.identity}>
-		<a
-			class={styles.status}
-			href="/contact"
-		>
-			<span
-				class={styles.statusDot}
-				aria-hidden="true"
-			></span>
-			open to work
-		</a>
 		<p class={styles.presentation}>chema ferrández - cz</p>
 		<p class={styles.intro}>
 			code builds products. growth brings users. behavior makes them work. i
