@@ -17,6 +17,8 @@ export const ACTUAL_STACK_AND_TOOLS = [
 	"python",
 	"prisma",
 	"wordpress",
+	"langChain",
+	"vectorDatabases",
 
 	"amplitude",
 	"ranki",
@@ -66,6 +68,14 @@ export const STACK_N_TOOLS: Record<ActualStackTypes, StackToolItem> = {
 	wordpress: {
 		name: "wordpress",
 		url: "https://wordpress.org/",
+	},
+	langChain: {
+		name: "langchain",
+		url: "https://www.langchain.com/",
+	},
+	vectorDatabases: {
+		name: "vector databases",
+		url: "https://en.wikipedia.org/wiki/Vector_database",
 	},
 
 	amplitude: {
