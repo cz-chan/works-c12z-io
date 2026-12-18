@@ -34,31 +34,31 @@ export const PAGES = PAGES_SCHEMA.parse({
 		heading: "cz's works",
 		title: "companies and projects i've been involved with",
 		description:
-			"chema ferrandez, growth product engineer. every company and freelance project i've worked on: what i built, when, from where, and what it moved.",
+			"chema ferrandez, ai product engineer with a growth background. every company and freelance project i've worked on: what i built and what it moved.",
 	},
 	works: {
 		heading: "my works",
 		title: "companies i've been involved with",
 		description:
-			"the companies i've worked at as a growth product engineer and product lead: what i built at each one, when, from where, and what it moved.",
+			"the companies i've worked at, from growth and product to ai product engineering: what i built at each one, when, from where, and what it moved.",
 	},
 	freelance: {
 		heading: "freelance works",
 		title: "projects i've been involved with",
 		description:
-			"the freelance projects i've taken on as an independent growth product engineer: who the client was, what i built for them, and what it moved.",
+			"the freelance projects i've taken on as an independent ai product engineer: who the client was, what i built for them, and what it moved.",
 	},
 	context: {
 		heading: "my context",
 		title: "who i am, what i do, and why",
 		description:
-			"growth, product, and behavioral economics. who i am, how I work, and why i’m obsessed with understanding the minds of the people who use what we build.",
+			"ai, product, growth and behavior. who i am, how i work, and why i care as much about the people who use a product as about the code behind it.",
 	},
 	contact: {
 		heading: "do we work?",
 		title: "let's talk about your product",
 		description:
-			"do you have a product that needs to grow? message me here, tell me what you're working on, and let's see if it makes sense for us to collaborate.",
+			"building a product with ai inside, or one that needs users? message me, tell me what you're working on, and let's see if it makes sense to work together.",
 	},
 	// not indexed: the og only has to say the page is gone
 	error: {
