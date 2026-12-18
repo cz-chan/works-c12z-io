@@ -7,6 +7,7 @@
 			"@works-path/*": ["./src/paths/works/*"],
 			"@contact-path/*": ["./src/paths/contact/*"],
 			"@context-path/*": ["./src/paths/context/*"],
+			"@now-path/*": ["./src/paths/now/*"],
 			"@main-path/*": ["./src/paths/main/*"],
 			"@error-path/*": ["./src/paths/404/*"],
 
