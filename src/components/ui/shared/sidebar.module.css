@@ -20,6 +20,11 @@
 		letter-spacing: var(--w-tracking);
 		text-wrap: balance;
 	}
+
+	& .homeLink {
+		color: inherit;
+		text-decoration: none;
+	}
 }
 
 .identity {
