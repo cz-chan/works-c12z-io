@@ -25,6 +25,7 @@ const PAGES_SCHEMA = z.object({
 	works: PAGES_INFO_SCHEMA,
 	freelance: PAGES_INFO_SCHEMA,
 	context: PAGES_INFO_SCHEMA,
+	now: PAGES_INFO_SCHEMA,
 	contact: PAGES_INFO_SCHEMA,
 	error: PAGES_INFO_SCHEMA,
 });
@@ -53,6 +54,12 @@ export const PAGES = PAGES_SCHEMA.parse({
 		title: "who i am, what i do, and why",
 		description:
 			"ai, product, growth and behavior. who i am, how i work, and why i care as much about the people who use a product as about the code behind it.",
+	},
+	now: {
+		heading: "what i'm doing",
+		title: "what i'm building and learning right now",
+		description:
+			"what i'm building, studying and practicing right now: ai agents, rag, open-source projects and courses, so you can see how i keep up to date.",
 	},
 	contact: {
 		heading: "do we work?",
