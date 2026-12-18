@@ -21,10 +21,10 @@ import CopyMarkdownCV from "./copy-as-md/CopyMarkdownCV.astro";
 		<p class={styles.presentation}>chema ferrández - cz</p>
 		<p class={styles.intro}>
 			code builds products. growth brings users. behavior makes them work. i
-			combine all three, with critical thinking, to scale products and revenue.
+			build ai products end to end and talk to the people who use them.
 		</p>
 		<p class={styles.intro}>
-			i'm a growth product engineer based in Spain, willing to travel.
+			i'm an ai product engineer with a growth background, based in Spain.
 		</p>
 	</section>
 
@@ -33,29 +33,27 @@ import CopyMarkdownCV from "./copy-as-md/CopyMarkdownCV.astro";
 			class={styles.navList}
 			role="list"
 		>
-			{
-				homeLinks.map((link) => {
-					const { href, label, note, download } = link;
-					const isExternal = href.startsWith("https");
-					const hasAttributes = isExternal
-						? { target: "_blank", rel: "noopener noreferrer" }
-						: {};
+			{homeLinks.map((link) => {
+				const { href, label, note, download } = link;
+				const isExternal = href.startsWith("https");
+				const hasAttributes = isExternal
+					? { target: "_blank", rel: "noopener noreferrer" }
+					: {};
 
-					return (
-						<li class={styles.navItem}>
-							<a
-								{...hasAttributes}
-								download={download}
-								class={styles.navLink}
-								href={href}
-							>
-								{label}
-							</a>
-							<span class={styles.navNote}>{note}</span>
-						</li>
-					);
-				})
-			}
+				return (
+					<li class={styles.navItem}>
+						<a
+							{...hasAttributes}
+							download={download}
+							class={styles.navLink}
+							href={href}
+						>
+							{label}
+						</a>
+						<span class={styles.navNote}>{note}</span>
+					</li>
+				);
+			})}
 			<li class={styles.navItem}>
 				<DownloadCV />
 			</li>
@@ -70,6 +68,7 @@ import CopyMarkdownCV from "./copy-as-md/CopyMarkdownCV.astro";
 		href="https://c12z.io"
 		target="_blank"
 		rel="noopener noreferrer"
-		>go to blog</a
 	>
+		go to blog
+	</a>
 </header>
