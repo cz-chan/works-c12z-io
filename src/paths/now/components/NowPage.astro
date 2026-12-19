@@ -1,0 +1,117 @@
+---
+import styles from "@now-path/components/now.module.css";
+
+import { NOW_SECTIONS, NOW_UPDATED } from "@global/now.ts";
+import { formatMonthYear } from "@utils/format-date.ts";
+---
+
+<section class={styles.section}>
+	<h1>what i'm doing</h1>
+
+	<div class={styles.intro}>
+		<p>
+			What I'm building, studying and practicing right now. AI moves fast, so
+			this page is how I keep myself, and you, up to date. Most of the
+			repositories I have on{" "}
+			<a
+				href="https://github.com/cz-chan"
+				target="_blank"
+				rel="me noopener noreferrer"
+			>
+				GitHub
+			</a>{" "}
+			are open source; you can go check them out.
+		</p>
+		<p class={styles.updated}>
+			last updated:{" "}
+			<time datetime={NOW_UPDATED.toISOString().slice(0, 10)}>
+				{formatMonthYear(NOW_UPDATED).toLowerCase()}
+			</time>
+		</p>
+	</div>
+
+	{NOW_SECTIONS.map(({ title, items }) => (
+		<div class={styles.group}>
+			<h2 class={styles.groupTitle}>{title}</h2>
+
+			<ul
+				class={styles.list}
+				role="list"
+			>
+				{items.map(({ name, note, status, href, courses }) => {
+					const Row = href ? "a" : "div";
+					const linkAttrs = href
+						? { href, target: "_blank", rel: "noopener noreferrer" }
+						: {};
+
+					return (
+						<li class={styles.item}>
+							<Row
+								class={styles.entry}
+								{...linkAttrs}
+							>
+								<span class={styles.entryText}>
+									<span class={styles.name}>{name}</span>
+									<span class={styles.note}>{note}</span>
+								</span>
+								<span class={styles.status}>{status}</span>
+							</Row>
+
+							{courses && courses.length > 0 && (
+								<details class={styles.courses}>
+									<summary class={styles.coursesToggle}>
+										{courses.length}{" "}
+										{courses.length === 1 ? "course" : "courses"}
+									</summary>
+
+									<ul
+										class={styles.courseList}
+										role="list"
+									>
+										{courses.map(({ name, course, repo, degree }) => (
+											<li class={styles.course}>
+												<span>{name}</span>
+												<span class={styles.courseLinks}>
+													{course && (
+														<a
+															href={course}
+															target="_blank"
+															rel="noopener noreferrer"
+															aria-label={`${name}: course`}
+														>
+															course
+														</a>
+													)}
+													{repo && (
+														<a
+															href={repo}
+															target="_blank"
+															rel="noopener noreferrer"
+															aria-label={`${name}: repo`}
+														>
+															repo
+														</a>
+													)}
+													{degree && (
+														<a
+															href={degree}
+															target="_blank"
+															rel="noopener noreferrer"
+															aria-label={`${name}: degree`}
+														>
+															degree
+														</a>
+													)}
+												</span>
+											</li>
+										))}
+									</ul>
+								</details>
+							)}
+						</li>
+					);
+				})}
+			</ul>
+		</div>
+	))}
+</section>
