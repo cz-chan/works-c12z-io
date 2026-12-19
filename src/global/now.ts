@@ -85,7 +85,7 @@ export const NOW_SECTIONS: NowSection[] = [
 						name: "node",
 						course:
 							"https://cursos.devtalles.com/courses/nodejs-de-cero-a-experto",
-						repo: "https://github.com/cz-chan/node-learnigs",
+						repo: "https://github.com/cz-chan/node-learnings",
 					},
 					{
 						name: "websockets",
