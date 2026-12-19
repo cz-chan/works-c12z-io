@@ -1,0 +1,3 @@
+[install]
+# only install versions published >= 1 day ago (pnpm default)
+minimumReleaseAge = 86400
