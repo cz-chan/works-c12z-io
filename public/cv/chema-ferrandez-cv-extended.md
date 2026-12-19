@@ -145,6 +145,6 @@ _Live_
 | Analytics & experiments & CRO | Amplitude, GA4, Mixpanel, GTM, Looker Studio, VWO, Hotjar, Clarity, Ahrefs, quasi-experiments |
 | CRM                           | HubSpot, Brevo, Salesforce, Airtable                                                          |
 
-**Languages:** Spanish (native) · English (intermediate, preparing Cambridge certification) · Valencian (preparing C1)
+**Languages:** Spanish (native) · English (intermediate, preparing Cambridge certification)
 
 **Writing:** blog, newsletter and posts on growth, product, behavioral economics and behavioral design at [c12z.io](https://c12z.io).

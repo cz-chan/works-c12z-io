@@ -65,6 +65,6 @@ Checks whether a page is readable by search engines _and_ AI assistants (metadat
 - **Growth, CRO & experimentation** — CXL, Product Hackers, Growth Rockstar · 2024–2026
 - **Chemical Engineering** — University of Alicante · 2014–2017
 
-**Languages:** Spanish (native) · English (intermediate, preparing Cambridge certification) · Valencian (preparing C1)
+**Languages:** Spanish (native) · English (intermediate, preparing Cambridge certification)
 
 **Writing:** growth, product and behavioral design at [c12z.io](https://c12z.io)
