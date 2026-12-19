@@ -1,0 +1,20 @@
+---
+import { PAGES } from "@global/pages-info.ts";
+
+import MainLayout from "@layouts/MainLayout.astro";
+import PagesSEO from "@seo/PagesSEO.astro";
+import GoBack from "@ui/goback/GoBack.astro";
+import NowPage from "@now-path/components/NowPage.astro";
+
+const NOW_PAGE = PAGES.now;
+---
+
+<MainLayout>
+	<PagesSEO
+		slot="head"
+		pageTitle={NOW_PAGE.title}
+		pageDescription={NOW_PAGE.description}
+	/>
+	<GoBack backHref="/" />
+	<NowPage />
+</MainLayout>
