@@ -1,70 +1,70 @@
 # Chema Ferrández
 
-Based in Alicante, Spain. Willing to travel.
-[linkedin/in/chemaferrandez](https://www.linkedin.com/in/chemaferrandez/) · [c12z.io](https://c12z.io) · [work@c12z.io](mailto:work@c12z.io)
+**AI Product Engineer** — I build AI products end to end and talk to the people who use them
+Alicante, Spain · willing to travel
+[work@c12z.io](mailto:work@c12z.io) · [linkedin.com/in/chemaferrandez](https://linkedin.com/in/chemaferrandez/) · [works.c12z.io](https://works.c12z.io) · [GitHub](https://github.com/cz-chan)
 
-_I am a Growth Product Engineer who builds products, studies why people use them, and figures out how to make them grow. I work across product, engineering and growth, using data, behavioral insights and technology to solve complex problems and build products that scale._
+> Code builds products. Growth brings users. Behavior makes them work.
 
-## PROFESSIONAL EXPERIENCE
+Hands-on software engineering plus 3+ years in product and growth at early-stage startups. I ship full-stack products with LLMs and agents inside them, find out what users need by talking to them, and measure whether it worked: a Forward Deployed Engineer (FDE) profile. Studying RAG and AI agents (Commit Academy) alongside a Web Development degree (DAW).
 
-**read it at [works.c12z.io](https://works.c12z.io)**
+**How I work:** talk to users → define the problem → build the smallest thing that tests it → measure → iterate.
 
-### [PrimitivoSanchez.com](https://primitivosanchez.com) — Freelance Fullstack Developer & Designer
+**Stack:** TypeScript, React, Astro · Node.js, PostgreSQL, Prisma · RAG, LangChain, agents, agent skills, MCPs, n8n · Amplitude, GA4
 
-Jul 2026 – Sep 2026 · On site
+---
 
-- Designed and built from scratch the corporate site and modernized the brand of a telecom company with 40+ years of history, without breaking brand recognition.
-- Full-stack architecture with Astro and React (frontend), Node.js, Express and Prisma (backend) and PostgreSQL, covering customer management, personal data, emails and billing; with Google Workspace, Resend and Factusol.
-- Ran SEO and keyword research for Google and LLM-based search across Alicante, Murcia and Vega Baja, and set up GA4, Search Console and Looker Studio to measure performance
+## Experience
 
-### [Spotlife](https://spotlifeapp.com) — Growth Product Manager
+**Full-stack Developer & Designer (freelance)** · Primitivo Sánchez — telecom company, 40+ years · On site · Jul – Sep 2026
 
-Jan 2026 – Jul 2026 · Remote
+- **Problem:** win local customers online and manage clients, data and billing in one place.
+- **Built:** website, brand refresh and back office from scratch: Astro + React, Node.js, Express, Prisma, PostgreSQL; integrated Google Workspace, Resend and Factusol. Built with Claude Code and spec-driven development.
+- **Measured:** local SEO for Alicante, Murcia and Vega Baja, tracked from day one in GA4, GTM, Search Console and Looker Studio.
 
-- Built the product analytics infrastructure from scratch in Amplitude: event taxonomy, user properties, tracking strategy, team dashboards and written documentation of the framework.
-- Ran user interviews on social media and travel habits plus recorded user testing sessions, turning behavioral patterns into acquisition, activation and retention decisions.
-- Owned the end-to-end growth strategy and onboarding design, connecting UGC and recommendations to the B2B monetization model and lifting activation and retention by ~17%.
+**Growth Product Manager** · Spotlife · Remote · Jan – Jul 2026
 
-### [HanditAI](https://handit.ai) — Growth and Marketing lead
+- Ran user interviews and built product analytics from scratch in **Amplitude** (event taxonomy, tracking plan, dashboards).
+- Redesigned onboarding: **~17% better activation and retention**.
+- Built internal tools in **Python and JavaScript**; worked with Data Science on AI image recognition and recommendations.
+- Designed the end-to-end growth strategy: acquisition, activation, retention and monetization loops, including B2B.
 
-Apr 2025 – Jun 2025 · Remote
+**Growth & Marketing Lead** · Handit AI (self-improving AI agents) · Remote · Apr – Jun 2025
 
-- Ran GTM across two business models (B2B SaaS for self-improving AI agents and open source monetized through infrastructure), including the transition, with partnerships, OSS integrations and a referral loop.
-- Built founder-led outbound (Apollo, LinkedIn, n8n) plus inbound on LinkedIn, Reddit and Product Hunt, improving conversion to pilots by ~20%.
-- Built growth analytics from scratch (Lovable, HubSpot and GitHub APIs) and an AI feedback system with n8n delivering daily content recommendations and the metrics for that content.
+- Defined the ICP with the founder and ran founder-led outbound + inbound: **~20% higher pilot conversion**.
+- Built growth analytics across **Lovable, HubSpot and GitHub APIs**, and an **n8n + LLM** system with daily recommendations.
 
-### [TuTrámiteFácil](https://tutramitefacil.es) - Growth, Marketing Manager & CMO
+**Growth Lead & CMO** · TuTrámiteFácil (legal-tech) · Elche · Mar – Oct 2024
 
-Mar 2024 – Oct 2024 · Elche University
+- User research to define two segments (B2C families, B2B small businesses); promoted to CMO.
+- Traffic too low for A/B tests, so I ran quasi-experiments: **CAC down ~20%**, **over an hour saved per customer**.
 
-- Built the growth system from scratch for B2C and B2B, from family and friends to social media, influencers, email and CRM, tailoring products and upsells to each grant.
-- Ran counterfactual quasi-experiments on website flows, pricing and positioning, backed by user interviews, cutting CAC by ~20% and saving over an hour per customer.
-- Built dashboards for marketing KPIs, unit economics and LTV used to communicate with some investors.
+_Earlier:_ Founder & CEO, Magnusem (PropTech, 2021–22) · CRM Manager, EnerGym (2022–24): **class registrations +22%**, **NPS +35%**
 
-### [Magnusem](https://magnusem.com) - Founder
+---
 
-Nov 2021 – Jun 2022 · Alicante
+## Projects
 
-PropTech for student housing in Alicante and Murcia: built and ran the business end-to-end (2 landlords, 3 properties and 12 tenants), from business model and website to sales and daily operations, with financial models, unit economics and investor pitches.
+**[qiip.me](https://qiip.me)** — Link toolkit for campaigns · _live, open source_
+UTM builder, branded QR generator, metadata validators. Rebuilding it agent-first, as a CLI before the web UI, so AI agents can use it directly; next: branded shortener, dynamic QR, HTML-to-Markdown.
 
-## Own Projects
+**[skills.c12z.io](https://skills.c12z.io)** — Open-source skills for AI agents · _live_
+Versioned, tested skills for Claude, Codex and others; one-command install on macOS, Linux and Windows. I dogfood them in my own projects.
 
-**[skills.c12z.io](https://skills.c12z.io)** — An open source collection of the agent skills I create and use in my day-to-day work and anyone can install and use them too. All skills are tested by agents or by me as part of dogfooding.
+**Squint** (squint.me) — _work in progress_
+Checks whether a page is readable by search engines _and_ AI assistants (metadata, schema, LLM-readiness), with fixes.
 
-**[qiip.me](https://qiip.me)** — link routing tool: reading-time and metadata validation, UTM builder and branded QR generator; currently adding dynamic QRs, HTML-to-Markdown for LLMs and a branded URL shortener.
+---
 
-**[lavidamodernaes.com](https://lavidamodernaes.com)** — searchable archive of hundreds of phrases from the show, structured by season, author and episode.
+## Education
 
-In progress: **squint.me**: real-time metadata, schema and LLM-readiness checks, **aromathic.com**: speech-to-text recipe network for family at this moment, and **cliima.com**: climate data for agricultural decisions.
+- **[Commit Academy: RAG & AI agents](https://www.commitacademy.io/curso-ai-engineering)** — ongoing · 2026 – present. [repo](https://github.com/cz-chan/ai/tree/main/courses/commit-academy/ai-engineering)
+- **Web Application Development (DAW)** — Associate degree · Sep 2025 – present
+- **Software development** — DevTalles, self-study (Node, React Native, Next.js, PostgreSQL, design patterns) · 2024 – present
+- **SEO & AEO/GEO** — Ranki Academy · ongoing
+- **Growth, CRO & experimentation** — CXL, Product Hackers, Growth Rockstar · 2024–2026
+- **Chemical Engineering** — University of Alicante · 2014–2017
 
-## Education & Knowledge
+**Languages:** Spanish (native) · English (intermediate, preparing Cambridge certification) · Valencian (preparing C1)
 
-- **DAW** — Associate Degree in Web Development.
-- **Behavioral Science**
-- **[CXL](https://cxl.com/institute/credential/9092826/)** — Growth, Marketing, Behavioral & CRO
-- **[Growth Rockstar](https://www.growthrockstar.com/alumni/chema-ferrndez)**
-- **[Product Hackers](https://www.linkedin.com/in/chemaferrandez/details/certifications/)** — Growth, CRO & Experimentation
-- **DevTalles** — Developer Skills
-- **Chemical Engineering** - University of Alicante
-
-[passage omitted]
+**Writing:** growth, product and behavioral design at [c12z.io](https://c12z.io)
